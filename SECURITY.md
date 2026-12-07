@@ -2,9 +2,9 @@
 
 ## Reporting
 
-Please report security problems privately through GitHub's
-"Report a vulnerability" (private vulnerability reporting) on this
-repository, not in public issues.
+Please do not put details of a security problem in a public issue. Open an
+issue titled "security contact" without details, and a private channel will be
+arranged.
 
 ## Scope
 
