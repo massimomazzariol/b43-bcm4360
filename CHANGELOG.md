@@ -3,6 +3,10 @@
 ## Unreleased
 
 - Documentation: CHANGELOG, KNOWN-ISSUES, SECURITY and ROADMAP added.
+- Reproducibility check (2026-12-07): the v0.1.0 patches rebuilt with the
+  official OpenWrt 25.12.5 bcm53xx SDK give a module whose functions are all
+  identical to the validated release module. The file hash differs: build paths,
+  the backports init stub, and the SDK kernel configuration (see KNOWN-ISSUES).
 
 ## v0.1.0 - 2026-09-27
 
@@ -19,5 +23,6 @@ b43 microcode 784.2).
   (sha256 `0deab632d5494b028b1f760e39150248c0f00c14d19f6475b9b9126a521660d5`):
   see [docs/VALIDATION.md](docs/VALIDATION.md).
 
-Later documentation and license-notice changes (2026-09-27 to 2026-10-04) did
-not change the patches.
+Changes after v0.1.0 (2026-09-27 to 2026-10-04) are documentation, photos and
+license notices. In the patches only the SPDX identifiers of patches 900 and 901
+changed (to GPL-2.0-or-later); no code changed.
