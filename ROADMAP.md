@@ -1,5 +1,7 @@
 # Roadmap
 
+Since January 2027 the remaining items continue in [rt-ac68u-openwrt](https://github.com/massimomazzariol/rt-ac68u-openwrt).
+
 Nothing here is a commitment, and no item below is validated yet.
 
 1. Reproducible build of v0.1.0 from a clean OpenWrt 25.12.5 SDK, with published

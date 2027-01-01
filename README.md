@@ -36,6 +36,12 @@ association and 5 GHz operation remain disabled.
 > BCM4360 are **not distributed with this repository**.
 > See [Hardware data requirement](#hardware-data-requirement).
 
+> [!NOTE]
+> **January 2027: work continues in [rt-ac68u-openwrt](https://github.com/massimomazzariol/rt-ac68u-openwrt).** That repository builds
+> a complete OpenWrt 25.12.7 image with 2.4 and 5 GHz Wi-Fi through
+> [b43-next](https://github.com/aleferri/b43-next) by Alessio Ferri. It compiles, but has not been
+> tested on a router yet. The code here stays at v0.1.0, the receive-only driver that we validated on hardware.
+
 ---
 
 ## Current status

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Work continues in [rt-ac68u-openwrt](https://github.com/massimomazzariol/rt-ac68u-openwrt) (January 2027), a complete OpenWrt 25.12.7 image
+  based on b43-next. What changed is explained there. No code changes here.
+- The finding about the RX channel word of microcode 784.2 is now a b43-next patch in that repository,
+  used only in its test image.
 - Documentation: CHANGELOG, KNOWN-ISSUES, SECURITY and ROADMAP added.
 - Reproducibility check (2026-12-07): the v0.1.0 patches rebuilt with the
   official OpenWrt 25.12.5 bcm53xx SDK give a module whose functions are all
